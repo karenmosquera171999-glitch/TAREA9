@@ -1,0 +1,7 @@
+Qué ocurre cuando ejecutas node server.js. 
+Qué mensaje aparece en la terminal. 
+Qué sucede cuando visitas la ruta /estado.
+
+Al ejecutar el comando node server.js, se inicia el servidor y queda listo para recibir solicitudes de los usuarios.
+En la terminal aparece un mensaje indicando que el servidor está funcionando correctamente y escuchando en un puerto determinado, por ejemplo: "Servidor ejecutándose en el puerto 3000".
+Cuando visitas la ruta /estado en el navegador, el servidor responde con la información configurada para esa ruta. Generalmente muestra un mensaje que confirma que el servicio está activo y funcionando sin problemas.
